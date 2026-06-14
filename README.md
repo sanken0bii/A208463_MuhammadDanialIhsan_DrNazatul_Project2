@@ -1,4 +1,4 @@
-# EduTrack — Project 2 (SDG 4: Quality Education)
+# EasyLearn — Project 2 (SDG 4: Quality Education)
 
 **Matric No:** A208463
 **Name:** Muhammad Danial Ihsan
